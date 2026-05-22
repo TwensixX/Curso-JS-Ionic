@@ -1,0 +1,54 @@
+body {
+    background-image: url('https://i.ytimg.com/vi/rr2H086z16s/maxresdefault.jpg');
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.cabecera {
+    background-color: #532624;
+    margin: 0 auto 50px;
+    font-size: 1.2rem;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 20%;
+    position: relative;
+}
+
+main .tarjetas {
+    display: flex;
+    justify-self: center;
+    column-gap: 730px;
+}
+
+.tarjeta {
+    background-color: #000000dd;
+    margin: 0 auto 50px;
+    font-size: 1.2rem;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 200px;
+    transition: 0.5s;
+    border-radius: 20px;
+    margin-top: 150px;
+}
+
+#html:hover {
+    background-color: #521101;
+    transform: scale(1.05);
+}
+
+#css:hover {
+    background-color: #011624;
+    transform: scale(1.05);
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    background-color: #532624;
+}

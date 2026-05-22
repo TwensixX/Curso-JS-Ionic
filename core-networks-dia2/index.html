@@ -3,12 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi web en Apache</title>
+    <title>Mi página web</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
-  <link rel="stylesheet" href="styles.css" />
 
   <body>
-    <h1>Mi primera web servida con Podman</h1>
-    <p>Apache sirve esta página desde un contenedor</p>
+    <header class="cabecera">
+      <h1>Mi página web</h1>
+      <p>Una práctica de HTML y CSS</p>
+    </header>
+    <main>
+      <section class="tarjetas">
+        <article class="tarjeta" id="html">
+          <h2>HTML</h2>
+          <p>HTML define la estructura de la página.</p>
+        </article>
+        <article class="tarjeta" id="css">
+          <h2>CSS</h2>
+          <p>CSS define la apariencia visual.</p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <p>Práctica del curso</p>
+    </footer>
   </body>
 </html>
