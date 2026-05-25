@@ -1,0 +1,50 @@
+body {
+    background-image: url("https://images.template.net/551106/Gradient-Background-edit-online.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    display: grid;
+}
+
+div {
+    background-color: #7b94caaa;
+    padding: 20px;
+    width: 36%;
+    height: 30vh;
+    text-align: center;
+    align-self: center;
+    justify-self: center;
+    align-content: center;
+    border: 1px solid rgb(166, 21, 239);
+    border-radius: 20px;
+}
+
+button {
+    margin-top: 0;
+    background-color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    transition: 0.2s;
+    box-shadow: 1px 1px 5px #1f1f1f;
+}
+
+button:hover {
+    background-color: #d8d8d8;
+    border: 2px solid #2a2a2a;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px #434343;
+}
+
+button:active {
+    box-shadow: none;
+    transition: 0.1s;
+}
+
+p {
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: xx-large;
+}
